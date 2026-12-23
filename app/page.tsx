@@ -118,7 +118,7 @@ export default function Home() {
       </main>
 
       <footer className="mx-auto max-w-[1500px] px-3 pb-8 text-center text-[11px] sm:px-6" style={{ color: "var(--faint)" }}>
-        DevBox · dibangun dengan Next.js · <a href="https://github.com/audhyno/devbox" className="underline" target="_blank" rel="noreferrer">kode sumber</a>
+        DevBox · dibuat oleh <a href="https://audhyno.vercel.app" className="underline" target="_blank" rel="noopener">Dude Audhyno Danarto</a> dengan Next.js · <a href="https://github.com/audhyno/devbox" className="underline" target="_blank" rel="noreferrer">kode sumber</a>
       </footer>
     </div>
   );
